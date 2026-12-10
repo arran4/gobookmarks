@@ -33,8 +33,8 @@ func sanitizeSession(w http.ResponseWriter, r *http.Request, session *sessions.S
 	if err == nil {
 		return session, nil
 	}
-	scErr := new(securecookie.MultiError)
-	if (errors.As(err, scErr) && scErr.IsDecode() && !scErr.IsInternal() && !scErr.IsUsage()) || errors.Is(err, securecookie.ErrMacInvalid) {
+	var scErr securecookie.MultiError
+	if (errors.As(err, &scErr) && scErr.IsDecode() && !scErr.IsInternal() && !scErr.IsUsage()) || errors.Is(err, securecookie.ErrMacInvalid) {
 		log.Printf("session error: %v", err)
 		if session != nil {
 			session.Options.MaxAge = -1
