@@ -4,7 +4,7 @@
 
 `gobookmarks` is a self-hosted personal landing page / start page that renders your bookmarks from a simple text file you own. Edit and store your data with visual tools or plain text, backed by Git (GitHub, GitLab, local Git, or SQL) so there is no lock-in and you always have history.
 
-![Screenshot_20250716_161941.png](media/Screenshot_20250716_161941.png)
+![Example bookmark start page with tabs, pages and categorized demo links](media/home-start-page.png)
 
 ## Features
 
@@ -251,7 +251,7 @@ https://syntax.fm                  Syntax.fm
 
 There is a visual editor that lets you rearrange links, categories, pages, and tabs. Use it for quick drag-and-drop adjustments; you can always fall back to the text editor for larger changes.
 
-![Screenshot_20250716_162044.png](media/Screenshot_20250716_162044.png)
+![Visual editor showing drag handles and category drop targets on the demo start page](media/edit-mode-visual-editor.png)
 
 ![media/simplescreenrecorder-2025-07-16_16.22.12.gif](media/simplescreenrecorder-2025-07-16_16.22.12.gif)
  
